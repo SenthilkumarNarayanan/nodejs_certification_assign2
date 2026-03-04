@@ -1,0 +1,40 @@
+{
+  "projects": [
+    {
+      "projectId": 101,
+      "projectName": "Website Redesign",
+      "projectDetails": {
+        "client": "Internal",
+        "startDate": "2024-01-01",
+        "endDate": "2024-06-30",
+        "budget": 50000,
+        "status": "In Progress",
+        "team": ["Frontend", "Backend", "Design"]
+      }
+    },
+    {
+      "projectId": 102,
+      "projectName": "Mobile App Development",
+      "projectDetails": {
+        "client": "TechCorp",
+        "startDate": "2024-02-15",
+        "endDate": "2024-08-31",
+        "budget": 75000,
+        "status": "Planning",
+        "team": ["iOS", "Android", "Backend"]
+      }
+    },
+    {
+      "projectId": 103,
+      "projectName": "Database Migration",
+      "projectDetails": {
+        "client": "DataSystems",
+        "startDate": "2024-03-01",
+        "endDate": "2024-05-30",
+        "budget": 30000,
+        "status": "Completed",
+        "team": ["DBA", "Backend", "DevOps"]
+      }
+    }
+  ]
+}
